@@ -30,17 +30,13 @@ export const site = {
   ],
 };
 
-export const tools = [
-  "Photoshop",
-  "Illustrator",
-  "Canva"
-];
+export const tools = ["Photoshop", "Illustrator", "Canva"];
 
 export const services = [
   {
     name: "Graphic Design",
     detail: "Visual identities and digital graphics.",
-  }
+  },
 ];
 
 export type LogoKind = "orbit" | "leaf" | "mono" | "hex" | "wave" | "pin";
@@ -108,7 +104,7 @@ export const logos: {
     accent: "#ff5c4d",
     image: file("logos", 6, "webp"),
   },
-    {
+  {
     title: "Kevin Christian Erum",
     description: "Logo",
     kind: "pin",
@@ -117,7 +113,7 @@ export const logos: {
     accent: "#ff5c4d",
     image: file("logos", 7, "webp"),
   },
-    {
+  {
     title: "SBNHS-SHS",
     description: "Sports Logo",
     kind: "pin",
