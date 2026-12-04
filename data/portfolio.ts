@@ -20,7 +20,7 @@ export const site = {
   name: "Kevin Erum",
   role: "Logo designer and sketch artist",
   intro:
-    "Every logo starts as a rough pencil drawing. These are the ones that made it to Adobe Illustrator, and the sketches that came before them.",
+    "Digital and traditional art by Kevin Erum, based in Angeles, Pampanga. Featuring logo design, visual identities, digital illustrations, traditional drawings, and selected personal and commissioned works.",
   email: "hello@example.com",
   location: "Philippines",
   socials: [
