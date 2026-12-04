@@ -108,6 +108,51 @@ export const logos: {
     accent: "#ff5c4d",
     image: file("logos", 6, "webp"),
   },
+    {
+    title: "Kevin Christian Erum",
+    description: "Logo",
+    kind: "pin",
+    bg: "#dbe2ee", // light, so the brand logo closes the row calmly
+    fg: "#3047ff",
+    accent: "#ff5c4d",
+    image: file("logos", 7, "webp"),
+  },
+    {
+    title: "SBNHS-SHS",
+    description: "Sports Logo",
+    kind: "pin",
+    bg: "#dbe2ee", // light, so the brand logo closes the row calmly
+    fg: "#3047ff",
+    accent: "#ff5c4d",
+    image: file("logos", 8, "webp"),
+  },
+  {
+    title: "Fight Force",
+    description: "Sports Logo",
+    kind: "pin",
+    bg: "#dbe2ee", // light, so the brand logo closes the row calmly
+    fg: "#3047ff",
+    accent: "#ff5c4d",
+    image: file("logos", 9, "webp"),
+  },
+  {
+    title: "Tennis",
+    description: "Sports Logo",
+    kind: "pin",
+    bg: "#dbe2ee", // light, so the brand logo closes the row calmly
+    fg: "#3047ff",
+    accent: "#ff5c4d",
+    image: file("logos", 10, "webp"),
+  },
+  {
+    title: "Checkmate Chess Club",
+    description: "Sports Logo",
+    kind: "pin",
+    bg: "#dbe2ee", // light, so the brand logo closes the row calmly
+    fg: "#3047ff",
+    accent: "#ff5c4d",
+    image: file("logos", 11, "webp"),
+  },
 ];
 
 export const sketches: { title: string; image?: string }[] = Array.from(
